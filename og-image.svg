@@ -1,27 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <!-- 배경 -->
   <rect width="1200" height="630" fill="#f7f5ef"/>
 
-  <!-- 상단 킥커 -->
-  <text x="80" y="120" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="900" letter-spacing="4" fill="#526b50">HELLO, NICE TO MEET YOU!</text>
+  <!-- 좌측 텍스트 -->
+  <text x="80" y="120" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="900" letter-spacing="5" fill="#526b50">TRIPNOTE · WHERE TO NEXT?</text>
 
-  <!-- 이름 (하이라이트 포함) -->
-  <text x="76" y="270" font-family="Inter, Pretendard, system-ui, sans-serif" font-size="92" font-weight="950" letter-spacing="-4" fill="#25251f">안녕하세요, 저는</text>
-  <rect x="74" y="300" width="430" height="34" fill="#d7f36a" transform="rotate(-1.5 289 317)"/>
-  <text x="76" y="340" font-family="Inter, Pretendard, system-ui, sans-serif" font-size="92" font-weight="950" letter-spacing="-4" fill="#25251f">조민준입니다.</text>
+  <text x="76" y="250" font-family="Inter, Pretendard, system-ui, sans-serif" font-size="88" font-weight="950" letter-spacing="-4" fill="#25251f">다음 여행지,</text>
+  <!-- 하이라이트 -->
+  <rect x="74" y="285" width="212" height="34" fill="#d7f36a" transform="rotate(-1.5 180 302)"/>
+  <text x="76" y="330" font-family="Inter, Pretendard, system-ui, sans-serif" font-size="88" font-weight="950" letter-spacing="-4" fill="#25251f">여기는 어때요?</text>
 
   <!-- 부제 -->
-  <text x="80" y="430" font-family="Inter, Pretendard, system-ui, sans-serif" font-size="30" font-weight="700" fill="#77776c">국민대학교 경영정보학부 · 여행을 좋아하는 학생</text>
-  <text x="80" y="476" font-family="Inter, Pretendard, system-ui, sans-serif" font-size="26" font-weight="500" fill="#77776c">새로운 경험을 쌓아가는 이야기를 소개해요.</text>
-
-  <!-- 우측 장식: sun sticker -->
-  <circle cx="1050" cy="170" r="80" fill="#d7f36a"/>
-  <text x="1050" y="200" font-family="Inter, system-ui, sans-serif" font-size="64" font-weight="900" text-anchor="middle" fill="#526b50" transform="rotate(12 1050 180)">✳</text>
-
-  <!-- 우측 장식: 프로필 카드 -->
-  <rect x="940" y="300" width="180" height="220" rx="28" fill="#c7dce9"/>
-  <circle cx="1030" cy="380" r="55" fill="#f1b9a8"/>
-  <rect x="985" y="430" width="90" height="70" rx="36" fill="#526b50"/>
+  <text x="80" y="420" font-family="Inter, Pretendard, system-ui, sans-serif" font-size="30" font-weight="700" fill="#77776c">국내외 여행지를 테마별로 추천하는 여행 큐레이션</text>
+  <text x="80" y="466" font-family="Inter, Pretendard, system-ui, sans-serif" font-size="26" font-weight="500" fill="#77776c">바다 · 산 · 도시 · 휴양 — 다음 여행을 찾아보세요.</text>
 
   <!-- 하단 바 -->
-  <text x="80" y="580" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="800" fill="#77776c">mynzunnn.github.io</text>
+  <text x="80" y="582" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="800" fill="#77776c">fascinating-cannoli-a582f2.netlify.app</text>
+
+  <!-- 우측: 여행 엽서 비주얼 -->
+  <g>
+    <!-- 엽서 카드 -->
+    <rect x="800" y="150" width="330" height="330" rx="28" fill="#fffef9" stroke="#deddd2" stroke-width="2"/>
+    <!-- 장면 영역 -->
+    <clipPath id="scene"><rect x="818" y="168" width="294" height="294" rx="18"/></clipPath>
+    <g clip-path="url(#scene)">
+      <!-- 하늘 -->
+      <rect x="818" y="168" width="294" height="160" fill="#cfe4ef"/>
+      <!-- 바다 -->
+      <rect x="818" y="320" width="294" height="142" fill="#8fc0d6"/>
+      <!-- 태양 -->
+      <circle cx="1060" cy="222" r="34" fill="#d7f36a"/>
+      <!-- 산 -->
+      <polygon points="880,330 950,205 1020,330" fill="#526b50"/>
+      <polygon points="985,330 1050,235 1115,330" fill="#6d8a6a"/>
+      <!-- 파도선 -->
+      <rect x="818" y="360" width="294" height="4" rx="2" fill="#ffffff" opacity="0.5"/>
+      <rect x="818" y="400" width="294" height="4" rx="2" fill="#ffffff" opacity="0.5"/>
+    </g>
+    <!-- 우표 스탬프 -->
+    <g transform="rotate(7 1095 180)">
+      <rect x="1065" y="150" width="60" height="70" rx="8" fill="#fffef9" stroke="#25251f" stroke-width="3" stroke-dasharray="5 4"/>
+      <text x="1095" y="197" font-family="Inter, system-ui, sans-serif" font-size="34" text-anchor="middle" fill="#25251f">✈</text>
+    </g>
+    <!-- 캡션 -->
+    <g transform="rotate(-2.5 880 455)">
+      <rect x="818" y="430" width="200" height="54" rx="12" fill="#fffef9" stroke="#25251f" stroke-width="2"/>
+      <text x="832" y="452" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="900" letter-spacing="1.5" fill="#77776c">POSTCARD FROM</text>
+      <text x="832" y="474" font-family="Inter, Pretendard, system-ui, sans-serif" font-size="18" font-weight="900" fill="#25251f">어딘가 멋진 곳 ✳</text>
+    </g>
+  </g>
 </svg>
